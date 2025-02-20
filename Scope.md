@@ -1,1 +1,1 @@
-Scope
+This mobile application is designed for university students who need a quick and efficient parking solution. The app will allow users to request a valet driver to pick up their car from designated parking lanes and park it in an available space on campus. Upon returning, users can request their vehicle to be retrieved. The application will include features such as user registration, payment processing, real-time valet tracking, and service ratings.
