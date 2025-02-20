@@ -17,13 +17,13 @@ The valet parking app will function as a bridge between students and valet drive
 * Service rating and feedback system
 
 
-### 1.3.3 User Characteristics
+### User Characteristics
 
 **Students:** Primary users who request valet services. They need an intuitive app interface and secure payment options.
 
 **Valet Drivers:** Verified drivers who handle vehicle parking and retrieval. They require real-time request notifications and GPS guidance.
 
-### 1.3.4 Limitations
+### Limitations
 
 * Service availability may be restricted to specific hours.
 
@@ -33,7 +33,7 @@ The valet parking app will function as a bridge between students and valet drive
 
 * Requires internet connectivity for real-time tracking and notifications.
 
-## 1.4 Definitions
+## Definitions
 
 **Valet Driver:** An authorized individual responsible for parking and retrieving users' vehicles.
 
