@@ -1,4 +1,4 @@
-## 3.1 External Interfaces
+## External Interfaces
 
 **Mobile Application:** Android and iOS compatibility (React Native)
 
@@ -8,7 +8,7 @@
 
 **Push Notifications:** Firebase Cloud Messaging or similar service for instant updates
 
-## 3.2 Functions
+## Functions
 
 * User login/logout and profile management
 
@@ -20,7 +20,7 @@
 
 * Service feedback submission
 
-## 3.3 Usability Requirements
+## Usability Requirements
 
 * Simple and intuitive UI for easy navigation
 
@@ -28,7 +28,7 @@
 
 * Accessible customer support or helpdesk
 
-## 3.4 Performance Requirements
+## Performance Requirements
 
 * The app should handle multiple valet requests concurrently without lag.
 
@@ -36,7 +36,7 @@
 
 * Payment transactions should be processed within a few seconds.
 
-## 3.5 Logical Database Requirements
+## Logical Database Requirements
 
 * User database storing registration details securely
 
@@ -46,7 +46,7 @@
 
 * Service history for user and valet reference
 
-## 3.6 Design Constraints
+## Design Constraints
 
 * Must comply with university parking regulations
 
