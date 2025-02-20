@@ -1,0 +1,1 @@
+The app aims to solve the issue of limited parking availability and long parking wait times by allowing students to request valet parking services easily.
