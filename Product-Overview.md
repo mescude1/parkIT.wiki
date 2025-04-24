@@ -59,6 +59,5 @@ This diagram represents the main components of the application and their interfa
 
 This diagram represents how the app will be deployed and onto what devices and what services will be used
 
-![Proyecto Integrador 1-27](https://github.com/user-attachments/assets/b0c1c347-3066-40be-ae2e-5a2d9c522b3d)
-
+![Proyecto Integrador 1-17](https://github.com/user-attachments/assets/3dd95344-91a2-48e7-b623-f28e5cc2274d)
 
