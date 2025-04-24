@@ -42,3 +42,23 @@ The valet parking app will function as a bridge between students and valet drive
 **Real-Time Tracking:** The live GPS location of valet drivers for users.
 
 **Service Rating:** A feedback system for users to review their valet experience.
+
+## Data Model
+
+This model represent each entity and its relationships, this data is persisted on a relational database server side
+
+![Proyecto Integrador 1-27](https://github.com/user-attachments/assets/d9fd5393-84c1-4e2f-a7d9-b4f394722c01)
+
+## Component Diagram
+
+This diagram represents the main components of the application and their interfaces and interactions
+
+![Proyecto Integrador 1-16](https://github.com/user-attachments/assets/84808b35-0488-4845-b91f-6cf23a3bcade)
+
+## Deployment Diagram
+
+This diagram represents how the app will be deployed and onto what devices and what services will be used
+
+![Proyecto Integrador 1-27](https://github.com/user-attachments/assets/b0c1c347-3066-40be-ae2e-5a2d9c522b3d)
+
+
