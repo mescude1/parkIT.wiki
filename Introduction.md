@@ -1,7 +1,7 @@
 ## Purpose
 
-This document is to outlines the requirements and specifications for a mobile application that provides valet parking services for students at a university campus. The app aims to solve the issue of limited parking availability and long parking wait times by allowing students to request valet parking services easily.
+This document outlines the requirements and specifications for a mobile application designed to provide valet parking services. The application aims to address common parking challenges such as limited parking availability and long waiting times by enabling users to conveniently request valet parking services through a digital platform.
 
 ## Scope
 
-This mobile application is designed for university students who need a quick and efficient parking solution. The app will allow users to request a valet driver to pick up their car from designated parking lanes and park it in an available space on campus. Upon returning, users can request their vehicle to be retrieved. The application will include features such as user registration, payment processing, real-time valet tracking, and service ratings.
+This mobile application is designed for those users who require a fast and efficient parking solution. The app allows users to request a valet driver to pick up their vehicle from designated drop-off areas and park it in an available parking space. When needed, users can request their vehicle to be retrieved and returned to them. The application includes features such as user registration, payment processing, real-time valet tracking, and service rating and feedback mechanisms.
