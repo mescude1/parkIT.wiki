@@ -1,10 +1,12 @@
 ### Product Perspective
 
-The valet parking app will function as a bridge between students and valet drivers, integrating with campus security systems and parking databases. It will be a standalone mobile application with a user-friendly interface and secure authentication.
+The valet parking application will function as an intermediary platform between users and valet drivers, facilitating the management of parking services through a centralized digital system. It may integrate with external systems such as parking management platforms, security systems, or third-party payment gateways.
+
+The system will operate as a standalone mobile application featuring a user-friendly interface, secure authentication mechanisms, and real-time service coordination capabilities.
 
 ### Product Functions
 
-* User registration and authentication (students and valet drivers)
+* User registration and authentication (customers and valet drivers)
 
 * Request valet parking service
 
@@ -19,7 +21,7 @@ The valet parking app will function as a bridge between students and valet drive
 
 ### User Characteristics
 
-**Students:** Primary users who request valet services. They need an intuitive app interface and secure payment options.
+**Customers:** Primary users who request valet parking services. They require an intuitive interface, fast request processing, secure payment options, and real-time updates on service status.
 
 **Valet Drivers:** Verified drivers who handle vehicle parking and retrieval. They require real-time request notifications and GPS guidance.
 
@@ -29,7 +31,7 @@ The valet parking app will function as a bridge between students and valet drive
 
 * Limited number of valet drivers may result in delays during peak hours.
 
-* Dependence on campus parking capacity and regulations.
+* Service capacity depends on available parking spaces and local regulations.
 
 * Requires internet connectivity for real-time tracking and notifications.
 
@@ -37,7 +39,7 @@ The valet parking app will function as a bridge between students and valet drive
 
 **Valet Driver:** An authorized individual responsible for parking and retrieving users' vehicles.
 
-**Parking Lane:** Designated areas where students can hand off their cars to valet drivers.
+**Parking Lane:** Designated areas where customers can hand off their cars to valet drivers.
 
 **Real-Time Tracking:** The live GPS location of valet drivers for users.
 
