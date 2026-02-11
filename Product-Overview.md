@@ -62,5 +62,5 @@ This diagram represents the main components of the application and their interfa
 
 This diagram represents how the app will be deployed and onto what devices and what services will be used
 
-<img width="1650" height="1140" alt="Deployment Diagram" src="https://github.com/user-attachments/assets/480b1925-e23a-44d9-8ddf-2a5ff8f73f89" />
+![Deployment Diagram (1)](https://github.com/user-attachments/assets/480b1925-e23a-44d9-8ddf-2a5ff8f73f89)
 
