@@ -66,4 +66,5 @@ This diagram represents how the app will be deployed and onto what devices and w
 
 ## System Architecture Diagram – Campus Parking App
 
-![Diagrama de Arquitectura](https://github.com/user-attachments/assets/0cf0a5f9-39f4-432c-9d9f-11ce2ac415b9)
+![Diagrama de Arquitectura (1)](https://github.com/user-attachments/assets/809641b0-906e-4843-a95b-55477e8df6b0)
+
