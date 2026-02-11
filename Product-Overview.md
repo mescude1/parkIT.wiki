@@ -47,7 +47,8 @@ The valet parking app will function as a bridge between students and valet drive
 
 This model represent each entity and its relationships, this data is persisted on a relational database server side
 
-![Proyecto Integrador 1-27](https://github.com/user-attachments/assets/d9fd5393-84c1-4e2f-a7d9-b4f394722c01)
+[Data Model.drawio (1).xml](https://github.com/user-attachments/files/25222790/Data.Model.drawio.1.xml)
+
 
 ## Component Diagram
 
