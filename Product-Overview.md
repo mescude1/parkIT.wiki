@@ -55,7 +55,8 @@ This model represent each entity and its relationships, this data is persisted o
 
 This diagram represents the main components of the application and their interfaces and interactions
 
-![Proyecto Integrador 1-16](https://github.com/user-attachments/assets/84808b35-0488-4845-b91f-6cf23a3bcade)
+![Diagrama de Componentes drawio (1)](https://github.com/user-attachments/assets/67c97699-9382-4b57-940d-9459a2d7fdfe)
+
 
 ## Deployment Diagram
 
