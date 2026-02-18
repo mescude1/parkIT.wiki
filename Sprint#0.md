@@ -1,4 +1,4 @@
-En el sprint#0 se presentaron las bases del proyecto parkIT, en el cual se observaron varias secciones:
+During Sprint #0, the foundations of the parkIT project were established, and several key sections were presented:
 
 Logo:
 
@@ -29,10 +29,14 @@ Diagrams
 <img width="1131" height="678" alt="Data Model drawio" src="https://github.com/user-attachments/assets/60576746-0527-4e5a-bc00-9efe3ed53236" />
 
 
-##Deployment Diagram
+##Deployment Diagram:
 
 <img width="873" height="591" alt="image" src="https://github.com/user-attachments/assets/c3c09669-df8f-44bc-8787-2c2dd8194c7c" />
 
+
+##System Architecture Diagram:
+
+<img width="891" height="401" alt="image" src="https://github.com/user-attachments/assets/c33f9ab3-6c27-4885-905f-f9e565289fa0" />
 
 
 Backlog: Se encuentra en la Wiki
