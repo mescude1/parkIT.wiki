@@ -1,7 +1,5 @@
 En el sprint#0 se presentaron las bases del proyecto parkIT, en el cual se observaron varias secciones:
 
-Idea del proyecto
-
 Mockups
 
 <img width="281" height="509" alt="image" src="https://github.com/user-attachments/assets/351c1f10-7c05-4b44-be48-330d1260f0e0" />
@@ -11,10 +9,10 @@ Mockups
 
 Diagramas
 
-<img width="794" height="564" alt="image" src="https://github.com/user-attachments/assets/88da3016-66f1-4882-b9ef-42c7792a1abd" />
-<img width="1131"
-<img width="1291" height="761" alt="Diagrama de Componentes drawio" src="https://github.com/user-attachments/assets/98707c78-b5ad-412e-86c0-d879f5597d92" />
- height="678" alt="Data Model drawio" src="https://github.com/user-attachments/assets/d39b3a8c-df5c-410f-ba81-2e6e44f624b9" />
+![Proyecto Integrador 2 (2)_page-0001 (1)](https://github.com/user-attachments/assets/7dea8bcc-dcb8-4286-a264-9ee1754d2fc2)
+<img width="1291" height="761" alt="Diagrama de Componentes drawio" src="https://github.com/user-attachments/assets/b77417c9-aec8-400e-bae9-d311abd46d35" />
+<img width="1131" height="678" alt="Data Model drawio" src="https://github.com/user-attachments/assets/60576746-0527-4e5a-bc00-9efe3ed53236" />
+
 
 Prototipo en FIGMA:
 
