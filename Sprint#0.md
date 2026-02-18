@@ -7,15 +7,14 @@ Mockups
 <img width="281" height="502" alt="image" src="https://github.com/user-attachments/assets/711dbc11-d1b5-4b91-90b2-7e7916a7937f" />
 <img width="259" height="529" alt="image" src="https://github.com/user-attachments/assets/6c96af20-d556-4855-afcd-8e9977d47a36" />
 
+Prototipo en FIGMA:
+
+https://www.figma.com/proto/v8Qo3uADHv3s4o1Ivqsq0h/ParkIT?node-id=1-2109&p=f&t=BCFW5jqrRq0MzeEB-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=22%3A30&show-proto-sidebar=1
+
 Diagramas
 
 ![Proyecto Integrador 2 (2)_page-0001 (1)](https://github.com/user-attachments/assets/7dea8bcc-dcb8-4286-a264-9ee1754d2fc2)
 <img width="1291" height="761" alt="Diagrama de Componentes drawio" src="https://github.com/user-attachments/assets/b77417c9-aec8-400e-bae9-d311abd46d35" />
 <img width="1131" height="678" alt="Data Model drawio" src="https://github.com/user-attachments/assets/60576746-0527-4e5a-bc00-9efe3ed53236" />
-
-
-Prototipo en FIGMA:
-
-https://www.figma.com/proto/v8Qo3uADHv3s4o1Ivqsq0h/ParkIT?node-id=1-2109&p=f&t=BCFW5jqrRq0MzeEB-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=22%3A30&show-proto-sidebar=1
 
 Backlog: Se encuentra en la Wiki
