@@ -1,5 +1,8 @@
 En el sprint#0 se presentaron las bases del proyecto parkIT, en el cual se observaron varias secciones:
 
+Logo:
+<img width="201" height="150" alt="image" src="https://github.com/user-attachments/assets/293b6120-f1c8-4d33-98d9-b45927427d18" />
+
 Mockups
 
 ![Proyecto Integrador 2 (2)_page-0001 (1)](https://github.com/user-attachments/assets/7dea8bcc-dcb8-4286-a264-9ee1754d2fc2)
@@ -14,10 +17,11 @@ https://www.figma.com/proto/v8Qo3uADHv3s4o1Ivqsq0h/ParkIT?node-id=1-2109&p=f&t=B
 
 Diagramas
 
-Diagrama de Componentes:
+##Diagrama de Componentes:
+
 <img width="1291" height="761" alt="Diagrama de Componentes drawio" src="https://github.com/user-attachments/assets/b77417c9-aec8-400e-bae9-d311abd46d35" />
 
-Data Model
+##Data Model
 <img width="1131" height="678" alt="Data Model drawio" src="https://github.com/user-attachments/assets/60576746-0527-4e5a-bc00-9efe3ed53236" />
 
 Backlog: Se encuentra en la Wiki
