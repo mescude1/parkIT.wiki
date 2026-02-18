@@ -28,4 +28,11 @@ Diagramas
 
 <img width="1131" height="678" alt="Data Model drawio" src="https://github.com/user-attachments/assets/60576746-0527-4e5a-bc00-9efe3ed53236" />
 
+
 Backlog: Se encuentra en la Wiki
+
+Evidencias Ceremonias:
+
+![WhatsApp Image 2026-02-06 at 3 50 32 PM](https://github.com/user-attachments/assets/f4d2242c-9893-45b5-9643-7d485c438495)
+![WhatsApp Image 2026-02-06 at 3 16 15 PM (1)](https://github.com/user-attachments/assets/4c78ff80-b898-4370-8ca9-52c11ffc5416)
+![WhatsApp Image 2026-02-06 at 3 16 15 PM](https://github.com/user-attachments/assets/15725b05-1f7d-460e-b559-a51f9da41aca)
