@@ -1,6 +1,7 @@
 En el sprint#0 se presentaron las bases del proyecto parkIT, en el cual se observaron varias secciones:
 
 Idea del proyecto
+
 Mockups
 
 <img width="281" height="509" alt="image" src="https://github.com/user-attachments/assets/351c1f10-7c05-4b44-be48-330d1260f0e0" />
