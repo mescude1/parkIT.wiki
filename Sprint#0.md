@@ -39,9 +39,9 @@ Diagrams
 <img width="891" height="401" alt="image" src="https://github.com/user-attachments/assets/c33f9ab3-6c27-4885-905f-f9e565289fa0" />
 
 
-Backlog: Se encuentra en la Wiki
+Backlog: Available in the Wiki
 
-Evidencias Ceremonias:
+Sprint Ceremony Evidence:
 
 ![WhatsApp Image 2026-02-06 at 3 50 32 PM](https://github.com/user-attachments/assets/f4d2242c-9893-45b5-9643-7d485c438495)
 ![WhatsApp Image 2026-02-06 at 3 16 15 PM (1)](https://github.com/user-attachments/assets/4c78ff80-b898-4370-8ca9-52c11ffc5416)
