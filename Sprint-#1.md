@@ -112,15 +112,15 @@ This phased approach allows validation of the model before large-scale expansion
 In this project, the naming convention follows the guidelines established in PEP 8 to ensure clean, consistent, and readable code. Variables and functions are named using the *snake_case* style, where all words are written in lowercase and separated by underscores. Classes follow the *PascalCase* (CapWords) convention, where each word starts with an uppercase letter, making them easily distinguishable from other elements. Constants are defined using *UPPER_CASE*, meaning they are written entirely in uppercase letters with underscores separating words. Applying these conventions improves code readability and makes the project easier to maintain and understand over time.
 
 
-## Archivo Maestro Sprint 1 
+## Master File Sprint 1 
 
 [Sprint-1-MVP-Versión-1-Documento-maestro-2026-1 (2).docx](https://github.com/user-attachments/files/26228948/Sprint-1-MVP-Version-1-Documento-maestro-2026-1.2.docx)
 
-## Ejecución de pruebas y Reporte de errores
+## Test Execution and Bug Reporting
 
 [Reporte de errores Linter Backend.txt](https://github.com/user-attachments/files/26228952/Reporte.de.errores.Linter.Backend.txt)
 
-## Archivo Matriz de Riesgos ParkIt
+## ParkIt Risk Matrix File
 
 [ParkIT_Matriz_Riesgos.xlsx](https://github.com/user-attachments/files/26145680/ParkIT_Matriz_Riesgos.xlsx)
 
