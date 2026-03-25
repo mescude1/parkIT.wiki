@@ -109,7 +109,11 @@ This phased approach allows validation of the model before large-scale expansion
 
 ## Archivo Maestro Sprint 1 
 
-[Sprint-1-MVP-Versión-1-Documento-maestro-2026-1 (2).docx](https://github.com/user-attachments/files/26187029/Sprint-1-MVP-Version-1-Documento-maestro-2026-1.2.docx)
+[Sprint-1-MVP-Versión-1-Documento-maestro-2026-1 (2).docx](https://github.com/user-attachments/files/26228948/Sprint-1-MVP-Version-1-Documento-maestro-2026-1.2.docx)
+
+## Ejecución de pruebas y Reporte de errores
+
+[Reporte de errores Linter Backend.txt](https://github.com/user-attachments/files/26228952/Reporte.de.errores.Linter.Backend.txt)
 
 ## Archivo Matriz de Riesgos ParkIt
 
