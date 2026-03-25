@@ -1,12 +1,12 @@
 ## Business Model – ParkIt
 
-1. Business Overview
+# 1. Business Overview
 
 ParkIt is a digital platform that operates as an intermediary between users who require parking solutions and independent valet drivers who provide the service.
 
 The application enables users to request a valet in real time, allowing them to delegate the parking process and optimize their time in high-demand environments such as universities and commercial areas.
 
-2. Revenue Model
+# 2. Revenue Model
 
 The platform follows a commission-based model, where revenue is generated from each completed valet service.
 
@@ -20,7 +20,7 @@ Dynamic pricing strategies based on demand
 Subscription-based plans for frequent users
 Partnerships with institutions, such as universities and commercial establishments
 
-3. Value Proposition
+# 3. Value Proposition
 
 ParkIt delivers value by addressing a critical urban problem: time lost searching for parking.
 
@@ -33,7 +33,7 @@ Enhanced vehicle security through tracking and verification mechanisms
 
 The platform focuses on making valet services accessible beyond luxury contexts, targeting everyday users.
 
-4. Customer Segments
+# 4. Customer Segments
 
 The platform targets the following segments:
 
@@ -41,7 +41,7 @@ Students in high-density environments (e.g., universities), who require efficien
 Professionals and visitors in commercial or urban areas with high parking demand
 Institutions and organizations interested in improving parking logistics within their facilities
 
-5. Key Resources
+# 5. Key Resources
 
 To operate effectively, ParkIt relies on:
 
@@ -50,7 +50,7 @@ GPS and real-time tracking systems
 Network of independent valet drivers
 Secure authentication and data management systems
 
-6. Key Activities
+# 6. Key Activities
 
 The main activities of the platform include:
 
@@ -59,7 +59,7 @@ Maintaining real-time communication between users and drivers
 Ensuring system reliability and performance
 Monitoring service quality through ratings and feedback
 
-7. Key Partners
+# 7. Key Partners
 
 Potential partners include:
 
@@ -68,7 +68,7 @@ Payment service providers
 Mapping and geolocation services
 Security and insurance providers
 
-8. Cost Structure
+# 8. Cost Structure
 
 The main cost components of the platform include:
 
@@ -78,7 +78,7 @@ Customer support and operations
 Marketing and user acquisition
 Driver onboarding and verification processes
 
-9. Risk Management
+# 9. Risk Management
 
 The business model considers several risks:
 
@@ -94,9 +94,9 @@ Real-time tracking systems
 Vehicle condition documentation (e.g., photo evidence)
 Operation within controlled private environments
 
-10. Growth Strategy
+# 10. Growth Strategy
 
-The growth strategy is structured in phases:
+##The growth strategy is structured in phases:
 
 Initial phase:
 Deployment in a controlled environment (e.g., university campus)
@@ -106,8 +106,6 @@ Scaling phase:
 Integration with commercial areas and broader urban environments
 
 This phased approach allows validation of the model before large-scale expansion.
-
-## Tipo de nombramiento del proyecto
 
 # Naming Convention in the Project
 
