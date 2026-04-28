@@ -7,3 +7,7 @@
 ## Costos Fijos
 
 <img width="402" height="239" alt="image" src="https://github.com/user-attachments/assets/e799b773-295b-425a-9c92-27533e72a520" />
+
+## Costos variables
+
+<img width="431" height="248" alt="image" src="https://github.com/user-attachments/assets/6095247b-5928-473b-b1b9-0a13ba0e2460" />
