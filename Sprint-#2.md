@@ -17,9 +17,14 @@
 Código - Riesgo - Descripción
 -- - -- - --
 R1 - Robo o daño del vehículo | Posible afectación del vehículo durante el servicio.
+
 R2 - Baja disponibilidad de conductores | Demanda alta sin suficientes valets activos.
+
 R3 - Fallo de la aplicación | Caída del sistema o errores críticos.
+
 R4 - Mala reputación digital | Comentarios negativos en redes o baja calificación.
+
 R5 - Problemas legales | Restricciones regulatorias para operar en ciertas zonas.
+
 R6 - Fraude en pagos | Intentos de pago falso o contracargos.
 
