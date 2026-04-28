@@ -15,7 +15,7 @@
 # 3. Riesgois<html>
 
 Código - Riesgo - Descripción
--- - -- - --
+
 R1 - Robo o daño del vehículo | Posible afectación del vehículo durante el servicio.
 
 R2 - Baja disponibilidad de conductores | Demanda alta sin suficientes valets activos.
