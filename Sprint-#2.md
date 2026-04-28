@@ -32,5 +32,22 @@ R6 - Fraude en pagos | Intentos de pago falso o contracargos.
 
 [ParkIT_Matriz_Riesgos.xlsx](https://github.com/user-attachments/files/27178502/ParkIT_Matriz_Riesgos.xlsx)
 
+# Estrategias de mitigación
+
+
+Riesgo | Estrategia
+
+R1 | GPS en tiempo real, evidencia fotográfica y póliza de seguro.
+
+R2 | Incentivos para conductores en horas pico.
+
+R3 | Copias de seguridad y monitoreo del servidor 24/7.
+
+R4 | Atención rápida de PQRS y seguimiento de calidad.
+
+R5 | Operar inicialmente en espacios privados autorizados.
+
+R6 | Integración con pasarelas seguras y validación antifraude.
+
 
 
