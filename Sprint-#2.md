@@ -28,3 +28,9 @@ R5 - Problemas legales | Restricciones regulatorias para operar en ciertas zonas
 
 R6 - Fraude en pagos | Intentos de pago falso o contracargos.
 
+# Matrices
+
+[ParkIT_Matriz_Riesgos.xlsx](https://github.com/user-attachments/files/27178502/ParkIT_Matriz_Riesgos.xlsx)
+
+
+
