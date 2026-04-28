@@ -13,17 +13,13 @@
 <img width="431" height="248" alt="image" src="https://github.com/user-attachments/assets/6095247b-5928-473b-b1b9-0a13ba0e2460" />
 
 # 3. Riesgois<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-Código | Riesgo | Descripción
--- | -- | --
-R1 | Robo o daño del vehículo | Posible afectación del vehículo durante el servicio.
-R2 | Baja disponibilidad de conductores | Demanda alta sin suficientes valets activos.
-R3 | Fallo de la aplicación | Caída del sistema o errores críticos.
-R4 | Mala reputación digital | Comentarios negativos en redes o baja calificación.
-R5 | Problemas legales | Restricciones regulatorias para operar en ciertas zonas.
-R6 | Fraude en pagos | Intentos de pago falso o contracargos.
 
-</body></html><!--EndFragment-->
-</body>
-</html>
+Código - Riesgo - Descripción
+-- - -- - --
+R1 - Robo o daño del vehículo | Posible afectación del vehículo durante el servicio.
+R2 - Baja disponibilidad de conductores | Demanda alta sin suficientes valets activos.
+R3 - Fallo de la aplicación | Caída del sistema o errores críticos.
+R4 - Mala reputación digital | Comentarios negativos en redes o baja calificación.
+R5 - Problemas legales | Restricciones regulatorias para operar en ciertas zonas.
+R6 - Fraude en pagos | Intentos de pago falso o contracargos.
+
