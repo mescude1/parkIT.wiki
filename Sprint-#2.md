@@ -12,7 +12,7 @@
 
 <img width="431" height="248" alt="image" src="https://github.com/user-attachments/assets/6095247b-5928-473b-b1b9-0a13ba0e2460" />
 
-# 3. Riesgois<html>
+# 3. Riesgos
 
 Código - Riesgo - Descripción
 
