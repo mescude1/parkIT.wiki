@@ -68,7 +68,7 @@ Sección | Respuesta
 
 ¿Los criterios de evaluación son medibles? R. Sí, se medirán indicadores objetivos como tiempo de ejecución, tasa de éxito, errores cometidos y nivel de satisfacción.
 
-Tareas Definidas para la Prueba
+## Tareas Definidas para la Prueba
 
 -Registrarse o iniciar sesión.
 
