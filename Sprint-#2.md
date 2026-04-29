@@ -68,4 +68,16 @@ Sección | Respuesta
 
 ¿Los criterios de evaluación son medibles? R. Sí, se medirán indicadores objetivos como tiempo de ejecución, tasa de éxito, errores cometidos y nivel de satisfacción.
 
+Tareas Definidas para la Prueba
 
+-Registrarse o iniciar sesión.
+
+-Solicitar un valet desde la ubicación actual.
+
+-Consultar tiempo estimado de llegada.
+
+-Confirmar entrega del vehículo.
+
+-Solicitar devolución del vehículo.
+
+Calificar el servicio recibido.
