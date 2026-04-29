@@ -55,6 +55,7 @@ Sección | Respuesta
 
 1. Tareas 
  
+
 ¿Las tareas están redactadas de forma comprensible? R. Sí, las tareas fueron redactadas con instrucciones claras, simples y directas para que cualquier usuario pueda entenderlas fácilmente.
 
 ¿Las tareas representan objetivos reales del usuario? R. Sí, cada tarea corresponde a acciones reales dentro de ParkIt, como solicitar valet, seguir al conductor, entregar el vehículo y pedir su devolución.
