@@ -49,5 +49,22 @@ R5 | Operar inicialmente en espacios privados autorizados.
 
 R6 | Integración con pasarelas seguras y validación antifraude.
 
+# Protocolo pruebas de usabilidad
+
+Sección | Respuesta
+
+1. Tareas 
+ 
+¿Las tareas están redactadas de forma comprensible? R. Sí, las tareas fueron redactadas con instrucciones claras, simples y directas para que cualquier usuario pueda entenderlas fácilmente.
+
+¿Las tareas representan objetivos reales del usuario? R. Sí, cada tarea corresponde a acciones reales dentro de ParkIt, como solicitar valet, seguir al conductor, entregar el vehículo y pedir su devolución.
+
+2. Hipótesis y Preguntas  
+
+¿Las hipótesis están formuladas con base en el diseño o supuestos previos? R. Sí, se basan en el supuesto de que una interfaz simple, moderna y organizada permitirá que los usuarios completen procesos rápidamente y sin ayuda.
+
+¿Las preguntas de investigación están alineadas con las tareas? R. Sí, las preguntas evalúan directamente si el usuario logra completar las tareas propuestas de manera eficiente y satisfactoria.
+
+¿Los criterios de evaluación son medibles? R. Sí, se medirán indicadores objetivos como tiempo de ejecución, tasa de éxito, errores cometidos y nivel de satisfacción.
 
 
