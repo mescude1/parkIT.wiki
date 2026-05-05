@@ -34,7 +34,7 @@ R6 - Payment fraud | Fake payment attempts or chargebacks.
 
 # Mitigation Strategies
 
-## Risk| Strategy
+## Risk | Strategy
 
 R1 | Real-time GPS, photographic evidence and insurance policy.
 
