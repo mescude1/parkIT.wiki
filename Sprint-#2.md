@@ -51,6 +51,8 @@ R6 | Integración con pasarelas seguras y validación antifraude.
 
 # Protocolo pruebas de usabilidad
 
+[Protocolo_Pruebas_ParkIT.docx](https://github.com/user-attachments/files/27414630/Protocolo_Pruebas_ParkIT.docx)
+
 Sección | Respuesta
 
 1. Tareas 
@@ -81,3 +83,11 @@ Sección | Respuesta
 -Solicitar devolución del vehículo.
 
 Calificar el servicio recibido.
+
+# Pruebas y Errores Actualizados
+
+[test_results.xml](https://github.com/user-attachments/files/27414625/test_results.xml)
+
+[Log Pruebas Automaticas.txt](https://github.com/user-attachments/files/27414640/Log.Pruebas.Automaticas.txt)
+
+[Log Pruebas Globales.txt](https://github.com/user-attachments/files/27414642/Log.Pruebas.Globales.txt)
