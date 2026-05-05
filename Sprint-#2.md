@@ -1,90 +1,87 @@
-# 1. Finanzas 
-## Presupuesto Pre-Operación
+# 1. Finance
+## Pre-Operation Budget
 
 <img width="495" height="242" alt="image" src="https://github.com/user-attachments/assets/594e5539-b93b-4ae2-bbe1-6f61565ea04f" />
 
-# 2. Presupuesto de la operación
-## Costos Fijos
+# 2. Operation Budget
+## Fixed Costs
 
 <img width="402" height="239" alt="image" src="https://github.com/user-attachments/assets/e799b773-295b-425a-9c92-27533e72a520" />
 
-## Costos variables
+## Variable Costs
 
 <img width="431" height="248" alt="image" src="https://github.com/user-attachments/assets/6095247b-5928-473b-b1b9-0a13ba0e2460" />
 
-# 3. Riesgos
+# 3. Risks
 
-Código - Riesgo - Descripción
+Code - Risk - Description
 
-R1 - Robo o daño del vehículo | Posible afectación del vehículo durante el servicio.
+R1 - Theft or vehicle damage | Possible damage to the vehicle during service.
 
-R2 - Baja disponibilidad de conductores | Demanda alta sin suficientes valets activos.
+R2 - Low driver availability | High demand without enough active valets.
 
-R3 - Fallo de la aplicación | Caída del sistema o errores críticos.
+R3 - Application failure | System crash or critical errors.
 
-R4 - Mala reputación digital | Comentarios negativos en redes o baja calificación.
+R4 - Poor digital reputation | Negative comments on social media or low ratings.
 
-R5 - Problemas legales | Restricciones regulatorias para operar en ciertas zonas.
+R5 - Legal issues | Regulatory restrictions for operating in certain areas.
 
-R6 - Fraude en pagos | Intentos de pago falso o contracargos.
+R6 - Payment fraud | Fake payment attempts or chargebacks.
 
 # Matrices
 
 [ParkIT_Matriz_Riesgos.xlsx](https://github.com/user-attachments/files/27178502/ParkIT_Matriz_Riesgos.xlsx)
 
-# Estrategias de mitigación
+# Mitigation Strategies
 
+## Risk| Strategy
 
-Riesgo | Estrategia
+R1 | Real-time GPS, photographic evidence and insurance policy.
 
-R1 | GPS en tiempo real, evidencia fotográfica y póliza de seguro.
+R2 | Incentives for drivers during peak hours.
 
-R2 | Incentivos para conductores en horas pico.
+R3 | Backups and 24/7 server monitoring.
 
-R3 | Copias de seguridad y monitoreo del servidor 24/7.
+R4 | Quick handling of complaints and quality follow-up.
 
-R4 | Atención rápida de PQRS y seguimiento de calidad.
+R5 | Initially operate in authorized private spaces.
 
-R5 | Operar inicialmente en espacios privados autorizados.
+R6 | Integration with secure payment gateways and anti-fraud validation.
 
-R6 | Integración con pasarelas seguras y validación antifraude.
-
-# Protocolo pruebas de usabilidad
+# Usability Testing Protocol
 
 [Protocolo_Pruebas_ParkIT.docx](https://github.com/user-attachments/files/27414630/Protocolo_Pruebas_ParkIT.docx)
 
-Sección | Respuesta
-
+Section | Answer
 1. Tareas 
- 
 
-¿Las tareas están redactadas de forma comprensible? R. Sí, las tareas fueron redactadas con instrucciones claras, simples y directas para que cualquier usuario pueda entenderlas fácilmente.
+Are the tasks written in a comprehensible way? A. Yes, the tasks were written with clear, simple and direct instructions so that any user can easily understand them.
 
-¿Las tareas representan objetivos reales del usuario? R. Sí, cada tarea corresponde a acciones reales dentro de ParkIt, como solicitar valet, seguir al conductor, entregar el vehículo y pedir su devolución.
+Do the tasks represent real user goals? A. Yes, each task corresponds to real actions within ParkIt, such as requesting a valet, tracking the driver, handing over the vehicle and requesting its return.
 
-2. Hipótesis y Preguntas  
+2. Hypotheses and Questions  
 
-¿Las hipótesis están formuladas con base en el diseño o supuestos previos? R. Sí, se basan en el supuesto de que una interfaz simple, moderna y organizada permitirá que los usuarios completen procesos rápidamente y sin ayuda.
+Are the hypotheses formulated based on the design or prior assumptions? A. Yes, they are based on the assumption that a simple, modern and organized interface will allow users to complete processes quickly and without assistance.
 
-¿Las preguntas de investigación están alineadas con las tareas? R. Sí, las preguntas evalúan directamente si el usuario logra completar las tareas propuestas de manera eficiente y satisfactoria.
+Are the research questions aligned with the tasks? A. Yes, the questions directly evaluate whether the user is able to complete the proposed tasks efficiently and satisfactorily.
 
-¿Los criterios de evaluación son medibles? R. Sí, se medirán indicadores objetivos como tiempo de ejecución, tasa de éxito, errores cometidos y nivel de satisfacción.
+Are the evaluation criteria measurable? A. Yes, objective indicators will be measured such as execution time, success rate, errors made and satisfaction level.
 
-## Tareas Definidas para la Prueba
+## Tasks Defined for the Test
 
--Registrarse o iniciar sesión.
+Register or log in.
 
--Solicitar un valet desde la ubicación actual.
+Request a valet from the current location.
 
--Consultar tiempo estimado de llegada.
+Check estimated arrival time.
 
--Confirmar entrega del vehículo.
+Confirm vehicle handover.
 
--Solicitar devolución del vehículo.
+Request vehicle return.
 
-Calificar el servicio recibido.
+Rate the service received.
 
-# Pruebas y Errores Actualizados
+# Updated Tests and Errors
 
 [test_results.xml](https://github.com/user-attachments/files/27414625/test_results.xml)
 
