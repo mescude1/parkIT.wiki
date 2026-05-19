@@ -39,6 +39,24 @@ Suscripciones premium | Planes mensuales para usuarios frecuentes | Fase 2
 Alianzas institucionales | Acuerdos con universidades y centros comerciales | Fase 3
 Publicidad segmentada | Espacios para anunciantes dentro de la plataforma | Fase 3
 
+<html>
+<body>
+<!--StartFragment--><h3 class="text-text-100 mt-3 -mb-1 text-[1.125rem] font-bold">4. Propuesta de Valor</h3>
+<h4 class="text-text-100 mt-2 -mb-1 text-base font-bold">4.1 Problema que Resuelve</h4>
+<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]">En ciudades colombianas de alta densidad como Medellín, la búsqueda de parqueadero representa una pérdida promedio de 20 a 30 minutos por visita en zonas de alta demanda. Esto genera congestión vehicular, estrés en el usuario y pérdida de productividad. Adicionalmente, el servicio de valet tradicional ha estado restringido a contextos de lujo, dejando sin atender a un amplio segmento de usuarios cotidianos.</p>
+<h4 class="text-text-100 mt-2 -mb-1 text-base font-bold">4.2 Beneficios Clave</h4>
+<div class="overflow-x-auto w-full px-2 mb-6">
+Beneficio | Descripción
+-- | --
+Ahorro de tiempo | Eliminación total del tiempo invertido en buscar parqueadero
+Accesibilidad | Valet disponible para cualquier usuario, no solo en contextos exclusivos
+Seguridad vehicular | Rastreo GPS, fotos de evidencia y valets verificados
+Experiencia digital | Proceso 100% gestionado desde el celular, sin efectivo
+Confianza y trazabilidad | Registro completo del servicio en tiempo real
+
+</div><!--EndFragment-->
+</body>
+</html>
 
 <hr>
 <h2>10. Estrategia de Crecimiento</h2>
