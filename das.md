@@ -52,13 +52,13 @@ Beneficio | Descripción
 Ahorro de tiempo | Eliminación total del tiempo invertido en buscar parqueadero
 -- | --
 Accesibilidad | Valet disponible para cualquier usuario, no solo en contextos exclusivos
-
+-- | 
 Seguridad vehicular | Rastreo GPS, fotos de evidencia y valets verificados
-
+-- | 
 Experiencia digital | Proceso 100% gestionado desde el celular, sin efectivo
--- | --
+-- | 
 Confianza y trazabilidad | Registro completo del servicio en tiempo real
--- | --
+-- | 
 
 </div><!--EndFragment-->
 </body>
