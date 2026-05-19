@@ -64,6 +64,21 @@ Confianza y trazabilidad | Registro completo del servicio en tiempo real
 </body>
 </html>
 
+<html>
+<body>
+<!--StartFragment--><h3 class="text-text-100 mt-3 -mb-1 text-[1.125rem] font-bold">5. Segmentos de Clientes</h3>
+<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]">ParkIt identifica tres segmentos primarios con características y necesidades diferenciadas:</p>
+<div class="overflow-x-auto w-full px-2 mb-6">
+Segmento | Perfil | Necesidad Principal
+-- | -- | --
+Estudiantes universitarios | 18-28 años, alto tráfico en campus, sensibles al tiempo | Eficiencia y precio accesible
+Profesionales y visitantes | 25-50 años, zonas comerciales y empresariales | Conveniencia y seguridad vehicular
+Instituciones y organizaciones | Universidades, centros comerciales, clínicas | Gestión eficiente del flujo vehicular
+
+</div><!--EndFragment-->
+</body>
+</html>
+
 <hr>
 <h2>10. Estrategia de Crecimiento</h2>
 <p>La expansión está estructurada en tres fases progresivas:</p>
