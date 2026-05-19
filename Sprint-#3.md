@@ -1,6 +1,4 @@
-# PARKIT — CASO DE NEGOCIO
-## Plataforma Digital de Valet Parking
-### Versión 1.0 | 2026
+# PARKIT — CASO DE NEGOCIO - FINAL
 
 # 1. Resumen Ejecutivo
 
