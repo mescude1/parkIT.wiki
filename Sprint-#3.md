@@ -7,7 +7,7 @@ ParkIt es una plataforma digital que conecta en tiempo real a usuarios que neces
 El modelo opera bajo un esquema de comisiones por servicio completado, generando ingresos escalables sin requerir infraestructura física propia. 
 ParkIt democratiza un servicio históricamente exclusivo, posicionándose como la primera solución de valet accesible para el usuario urbano cotidiano.
 
-Propuesta de valor central:"Recupera tu tiempo. Nosotros nos encargamos del parqueo.
+Propuesta de valor central: "Recupera tu tiempo. Nosotros nos encargamos del parqueo."
 
 # 2. Descripción del Negocio
 
@@ -29,8 +29,6 @@ Asignación automática del valet disponible más cercano
 Seguimiento GPS en tiempo real del vehículo
 
 Documentación fotográfica del estado del vehículo al inicio y fin del servicio
-
-Procesamiento del pago digital a través de pasarela integrada
 
 Calificación y retroalimentación del servicio
 
@@ -60,17 +58,17 @@ En ciudades colombianas de alta densidad como Medellín, la búsqueda de parquea
 # 4.2 Beneficios Clave
 
 Beneficio | Descripción
--- | --
+
 Ahorro de tiempo | Eliminación total del tiempo invertido en buscar parqueadero
--- | --
+
 Accesibilidad | Valet disponible para cualquier usuario, no solo en contextos exclusivos
--- | --
+
 Seguridad vehicular | Rastreo GPS, fotos de evidencia y valets verificados
--- | --
-Experiencia digital | Proceso 100% gestionado desde el celular, sin efectivo
--- | --
+
+Experiencia digital | Proceso 100% gestionado desde el celular
+
 Confianza y trazabilidad | Registro completo del servicio en tiempo real
--- | --
+
 
 # 5. Segmentos de Clientes
 
@@ -92,14 +90,17 @@ Infraestructura de aplicación móvil (iOS y Android)
 Sistemas GPS y rastreo en tiempo real
 Red de conductores valet verificados y certificados
 Sistemas de autenticación y gestión segura de datos
-Integración con pasarelas de pago nacionales
 
 Actividades Clave:
 
 Gestión de solicitudes y asignación inteligente de valets
+
 Comunicación en tiempo real entre usuario y conductor
+
 Garantía de disponibilidad y rendimiento del sistema
+
 Verificación y onboarding de conductores
+
 Monitoreo de calidad mediante calificaciones y retroalimentación
 
 # 7. Socios Estratégicos
