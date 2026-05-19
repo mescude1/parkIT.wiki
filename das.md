@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><p>Aquí tienes el caso de negocio completo en español, listo para copiar y pegar:</p>
+
 <hr>
 <h1>PARKIT — CASO DE NEGOCIO</h1>
 <p><strong>Plataforma Digital de Valet Parking</strong>
