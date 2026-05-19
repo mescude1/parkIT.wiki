@@ -56,7 +56,7 @@ Accesibilidad | Valet disponible para cualquier usuario, no solo en contextos ex
 Seguridad vehicular | Rastreo GPS, fotos de evidencia y valets verificados
 
 Experiencia digital | Proceso 100% gestionado desde el celular, sin efectivo
-
+-- | --
 Confianza y trazabilidad | Registro completo del servicio en tiempo real
 -- | --
 
