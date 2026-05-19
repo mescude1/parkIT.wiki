@@ -9,7 +9,7 @@ ParkIt es una plataforma digital que conecta en tiempo real a usuarios que neces
 El modelo opera bajo un esquema de comisiones por servicio completado, generando ingresos escalables sin requerir infraestructura física propia. 
 ParkIt democratiza un servicio históricamente exclusivo, posicionándose como la primera solución de valet accesible para el usuario urbano cotidiano.
 
-## Propuesta de valor central:"Recupera tu tiempo. Nosotros nos encargamos del parqueo.
+Propuesta de valor central:"Recupera tu tiempo. Nosotros nos encargamos del parqueo.
 
 # 2. Descripción del Negocio
 
