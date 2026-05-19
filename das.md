@@ -19,7 +19,7 @@ Ser la plataforma de movilidad urbana más confiable de Latinoamérica, transfor
 ## 2.2 Misión
 Conectar usuarios con valets certificados a través de tecnología, ofreciendo seguridad, trazabilidad y eficiencia en cada servicio.
 
-##2.3 Descripción de la Plataforma
+## 2.3 Descripción de la Plataforma
 ParkIt opera como intermediario digital entre dos actores principales: el usuario final (quien requiere el servicio) y el conductor valet independiente (quien lo ejecuta). 
 
 ## La aplicación gestiona el ciclo completo del servicio:
