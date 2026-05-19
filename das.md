@@ -199,18 +199,3 @@ Extensión a otras universidades y centros comerciales en Medellín. Incorporaci
 
 Integración con zonas comerciales urbanas de mayor escala, lanzamiento de suscripciones premium y expansión a otras ciudades del país como Bogotá, Cali y Barranquilla.
 
-## 11. Conclusiones y Próximos Pasos
-
-ParkIt representa una oportunidad de negocio sólida en el ecosistema de movilidad urbana colombiana. La combinación de un problema real y masivo, un modelo de ingresos escalable y una inversión inicial moderada posicionan al proyecto como viable y atractivo para inversión temprana.
-
-## Próximos pasos inmediatos:
-
-Constitución legal de la empresa (S.A.S.) y apertura de cuenta bancaria empresarial
-
-Desarrollo del MVP de la aplicación móvil (iOS y Android)
-
-Firma de acuerdo piloto con institución universitaria en Medellín
-
-Reclutamiento y certificación del primer grupo de valets (mínimo 10 conductores)
-
-Lanzamiento de campaña de expectativa y adquisición de usuarios tempranos
