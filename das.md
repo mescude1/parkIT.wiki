@@ -4,7 +4,7 @@
 <hr>
 <h1>PARKIT — CASO DE NEGOCIO</h1>
 <p><strong>Plataforma Digital de Valet Parking</strong>
-Versión 1.0 | 2025 | Confidencial</p>
+Versión 1.0 | 2025 </p>
 <hr>
 <h2>1. Resumen Ejecutivo</h2>
 <p>ParkIt es una plataforma digital que conecta en tiempo real a usuarios que necesitan soluciones de parqueo con conductores valet independientes certificados. A través de una aplicación móvil intuitiva, el usuario solicita un valet, delega el proceso de estacionamiento y recupera su tiempo en entornos de alta demanda como universidades, centros comerciales y zonas empresariales.</p>
