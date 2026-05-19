@@ -37,12 +37,13 @@ Procesamiento del pago digital a través de pasarela integrada
 Calificación y retroalimentación del servicio
 
 # 3. Modelo de Ingresos
+
 El modelo de monetización principal se fundamenta en una comisión por transacción exitosa. Por cada servicio de valet completado, la plataforma retiene un porcentaje del valor total cobrado al usuario, transfiriendo el remanente al conductor valet.
 
 # Fuentes de ingreso:
 
 Fuente | Descripción | Etapa
--- | -- | --
+
 Comisión por servicio | Porcentaje retenido por cada valet completado | Inmediata
 
 Precios dinámicos | Tarifas variables según demanda y horario pico | Fase 2
