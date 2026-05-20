@@ -72,7 +72,7 @@ Confianza y trazabilidad | Registro completo del servicio en tiempo real
 
 # 5. Segmentos de Clientes
 
-## ParkIt identifica tres segmentos primarios con características y necesidades diferenciadas:
+ParkIt identifica tres segmentos primarios con características y necesidades diferenciadas:
 
 Segmento | Perfil | Necesidad Principal
 
